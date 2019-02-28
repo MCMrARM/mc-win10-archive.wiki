@@ -20,9 +20,7 @@ To obtain it using the live Linux way:
 - Burn it to a CD or use Rufus to format an USB pendrive and put the image on it.
 - Boot the PC from the CD/USB. When you get an option to select that, select Try Ubuntu,
   DO NOT install it.
-- Open the file explorer (the folder icon on the left), select the Windows drive, navigate to
-  Windows\SoftwareDistribution\DataStore, copy the folder to Documents, then create an archive (see the
-  right click menu).
+- Open the file explorer (the folder/safe icon on the left, named Files), select Other Locations, then select the "XXX GB Volume" entry, navigate to Windows\SoftwareDistribution, copy the DataStore folder to Documents, then create an archive (right click->Compress...).
 - Open Firefox and upload it to a site like transfer.sh, and send me the link.
 - This is all. You don't need to follow anything else here.
 
