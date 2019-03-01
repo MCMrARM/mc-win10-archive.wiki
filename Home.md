@@ -25,6 +25,7 @@ To obtain it using the live Linux way:
 - This is all. You don't need to follow anything else here.
 
 To obtain it from a running system you can do the following:
+- **MAKE SURE BEFORE BOOTING THAT THE PC WILL NOT CONNECT TO THE INTERNET**. If it manages to connect, even for a few seconds, it's very likely the file will become completely useless.
 - Stop the Windows Update service (otherwise you won't be able to copy it)
 - Copy C:\Windows\SoftwareDistribution\DataStore to another place and ZIP it
 - (Optional) Restart the Windows Update service
